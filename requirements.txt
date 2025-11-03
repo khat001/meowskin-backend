@@ -1,0 +1,7 @@
+flask>=2.3.0
+flask-cors>=4.0.0
+torch>=2.6.0
+torchvision>=0.21.0
+pillow>=10.0.0
+huggingface-hub>=0.17.0
+gunicorn>=21.2.0
